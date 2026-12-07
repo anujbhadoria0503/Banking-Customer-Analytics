@@ -155,7 +155,3 @@ The response contains prediction (0 or 1), probability for class 1 when predict_
 - The segmentation request model includes mortgage, but the current segmentation router uses only five features.
 - CORS is configured to allow all origins, methods and headers in the current FastAPI application.
 - Load pickle artifacts only from trusted sources.
-
-## License
-
-No license file was present in the repository tree when this documentation was prepared.
